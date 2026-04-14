@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Car Rental</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <h2 class="logo">DriveX</h2>
+  <div>
+    <a href="index.html">Home</a>
+    <a href="cars.html">Cars</a>
+    <a href="login.html">Login</a>
+  </div>
+</nav>
+
+<!-- FULL SCREEN SLIDER -->
+<div class="slider">
+
+  <div class="slide active" style="background-image:url('https://images.unsplash.com/photo-1549924231-f129b911e442')">
+    <h1>Drive Luxury</h1>
+  </div>
+
+  <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1511919884226-fd3cad34687c')">
+    <h1>Feel the Speed</h1>
+  </div>
+
+  <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1503376780353-7e6692767b70')">
+    <h1>Your Dream Car Awaits</h1>
+  </div>
+
+</div>
+
+<script>
+let slides = document.querySelectorAll(".slide");
+let index = 0;
+
+setInterval(()=>{
+  slides[index].classList.remove("active");
+  index = (index + 1) % slides.length;
+  slides[index].classList.add("active");
+},3000);
+</script>
+
+</body>
+</html>
